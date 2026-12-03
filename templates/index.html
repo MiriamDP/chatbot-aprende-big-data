@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprende Big Data</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='logo.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <div class="marca">
+      <img src="{{ url_for('static', filename='logo.svg') }}" alt="" width="48" height="48">
+      <div>
+        <h1>Aprende Big Data</h1>
+        <p id="estado" class="estado">Comprobando conexión...</p>
+      </div>
+    </div>
+    <button id="nuevo" type="button">Nuevo chat</button>
+  </header>
+
+  <main id="chat">
+    <section id="bienvenida">
+      <img src="{{ url_for('static', filename='logo.svg') }}" alt="Logo de Aprende Big Data" width="110" height="110">
+      <h2>¡Hola! ¿Qué quieres aprender hoy?</h2>
+      <p>Elige un tema o escribe tu pregunta abajo.</p>
+      <div class="temas">
+        <button type="button" data-pregunta="¿Qué es Big Data y cuáles son las 5 V?">Las 5 V</button>
+        <button type="button" data-pregunta="Explícame qué es Hadoop y para qué sirve.">Hadoop</button>
+        <button type="button" data-pregunta="¿Cómo funciona HDFS?">HDFS</button>
+        <button type="button" data-pregunta="Explícame MapReduce con un ejemplo sencillo.">MapReduce</button>
+        <button type="button" data-pregunta="¿Qué es Apache Spark? Pon un ejemplo en PySpark.">Spark</button>
+        <button type="button" data-pregunta="¿Qué diferencia hay entre una base de datos SQL y una NoSQL?">SQL y NoSQL</button>
+        <button type="button" data-pregunta="Hazme un test de Big Data, una pregunta cada vez.">Ponme a prueba</button>
+      </div>
+    </section>
+    <div id="mensajes" aria-live="polite"></div>
+  </main>
+
+  <footer>
+    <form id="formulario">
+      <textarea id="entrada" rows="1" placeholder="Escribe tu pregunta..." aria-label="Tu pregunta"></textarea>
+      <button id="enviar" type="submit">Enviar</button>
+    </form>
+    <p class="aviso">El chatbot puede equivocarse. Comprueba la información importante.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

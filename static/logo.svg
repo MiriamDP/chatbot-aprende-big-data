@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Logo de Aprende Big Data">
+  <!-- Fondo -->
+  <rect width="120" height="120" rx="28" fill="#e9e2fb"/>
+
+  <!-- Conexiones entre los datos -->
+  <g stroke="#6b5b95" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M62 52 L88 30"/>
+    <path d="M66 68 L97 62"/>
+    <path d="M62 84 L87 95"/>
+    <path d="M88 30 L97 62 L87 95"/>
+  </g>
+
+  <!-- Base de datos: tres capas -->
+  <g stroke="#6b5b95" stroke-width="3" stroke-linejoin="round">
+    <path d="M18 74 v16 c0 6 11 10 24 10 s24 -4 24 -10 v-16" fill="#ffd9c2"/>
+    <path d="M18 56 v18 c0 6 11 10 24 10 s24 -4 24 -10 v-18" fill="#f9c9dc"/>
+    <path d="M18 36 v20 c0 6 11 10 24 10 s24 -4 24 -10 v-20" fill="#c5ead9"/>
+    <ellipse cx="42" cy="36" rx="24" ry="10" fill="#e3f6ee"/>
+  </g>
+
+  <!-- Nodos de la red -->
+  <g stroke="#6b5b95" stroke-width="3">
+    <circle cx="88" cy="30" r="9" fill="#f9c9dc"/>
+    <circle cx="97" cy="62" r="8" fill="#c4dcf8"/>
+    <circle cx="87" cy="95" r="9" fill="#c5ead9"/>
+  </g>
+</svg>

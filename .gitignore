@@ -1,0 +1,4 @@
+# El archivo .env tiene tu clave secreta: nunca se sube a GitHub
+.env
+__pycache__/
+.venv/
