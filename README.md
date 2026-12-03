@@ -13,7 +13,7 @@ El chatbot no responde "de memoria": antes de contestar, busca en los apuntes de
 - Gloria Sánchez Ramírez
 - Miriam Díaz Plaza
 - Lorena Herranz Pascual
-
+- Lucía González Rosas
 ---
 
 ## 🎯 Descripción
